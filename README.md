@@ -81,18 +81,6 @@ ai-meeting-notes-automation/
 
 ---
 
-## Workflow Diagram
-
-```mermaid
-flowchart TD
-A[Upload Meeting Transcript] --> B[NotebookLM Analysis]
-B --> C[Extract Key Information]
-C --> D[Generate Meeting Minutes]
-D --> E[Review & Improve]
-E --> F[Export Final Output]
-```
-
----
 
 ## Example Use Cases
 
